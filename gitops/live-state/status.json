@@ -1,0 +1,1 @@
+{ "replicas": 1, "image": "app:v2.1.0" }
